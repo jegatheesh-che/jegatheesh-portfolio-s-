@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jegatheesh | Future Tech Entrepreneur</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">INITIALIZING</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">JEG<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- Hamburger for mobile -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero">
+    <!-- Animated grid background -->
+    <div class="hero-grid"></div>
+    <!-- Glowing orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, World. I'm</p>
+      <h1 class="hero-name">Jegatheesh</h1>
+      <h2 class="hero-title">
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-tagline">
+        Building tomorrow's solutions today — where <span class="accent">innovation</span> meets <span class="accent">technology</span>.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">Contact Me</a>
+        <a href="#projects" class="btn-ghost">View Projects</a>
+      </div>
+      <!-- Scroll indicator -->
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-label">01 / About</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-layout">
+        <!-- Avatar placeholder with initials -->
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-initials">JEG</div>
+          </div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm <strong>Jegatheesh</strong>, a passionate student on a mission to shape the future
+            through <span class="accent">technology and entrepreneurship</span>. I dive deep into
+            programming, electronics, and innovative thinking — turning ideas into real-world solutions.
+          </p>
+          <p>
+            From coding websites to building Arduino-powered hardware, I believe that the best
+            entrepreneurs are the ones who can <em>build</em> what they imagine. I'm constantly
+            learning, experimenting, and pushing boundaries to become a creator who makes a genuine
+            difference.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🎓 Student</span>
+            <span class="tag">💡 Innovator</span>
+            <span class="tag">⚡ Maker</span>
+            <span class="tag">🚀 Entrepreneur</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title">My Toolkit</h2>
+      <div class="skills-grid">
+
+        <!-- Skill Card: HTML -->
+        <div class="skill-card" data-level="85">
+          <div class="skill-icon">&#60;/&#62;</div>
+          <h3>HTML</h3>
+          <p>Semantic, accessible markup — the foundation of every great website.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <!-- Skill Card: CSS -->
+        <div class="skill-card" data-level="80">
+          <div class="skill-icon">✦</div>
+          <h3>CSS</h3>
+          <p>Responsive layouts, animations, and pixel-perfect styling.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <!-- Skill Card: JavaScript -->
+        <div class="skill-card" data-level="70">
+          <div class="skill-icon">{ }</div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, logic building, and interactive experiences.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <!-- Skill Card: Python -->
+        <div class="skill-card" data-level="55">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <p>Scripting, automation, and exploring data science fundamentals.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+          <span class="skill-percent">55%</span>
+        </div>
+
+        <!-- Skill Card: Electronics & Arduino -->
+        <div class="skill-card" data-level="75">
+          <div class="skill-icon">⚡</div>
+          <h3>Electronics & Arduino</h3>
+          <p>Circuit design, sensor integration, and hardware prototyping.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <!-- Skill Card: Problem Solving -->
+        <div class="skill-card" data-level="90">
+          <div class="skill-icon">♟</div>
+          <h3>Problem Solving</h3>
+          <p>Breaking down complex challenges into elegant, actionable solutions.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title">What I've Built</h2>
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <div class="project-card">
+          <div class="project-number">01</div>
+          <div class="project-icon">🪖</div>
+          <h3>Smart Helmet</h3>
+          <p>
+            An Arduino-powered helmet with built-in accident detection, automatic SOS alerts,
+            and real-time GPS tracking — making two-wheeler safety smarter.
+          </p>
+          <div class="project-tags">
+            <span>Arduino</span>
+            <span>IoT</span>
+            <span>Safety Tech</span>
+          </div>
+          <div class="project-hover-bar"></div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card">
+          <div class="project-number">02</div>
+          <div class="project-icon">🚗</div>
+          <h3>Arduino Smart Car</h3>
+          <p>
+            A remote-controlled smart car with obstacle avoidance, line-following capability,
+            and Bluetooth control — a full hardware + software integration project.
+          </p>
+          <div class="project-tags">
+            <span>Arduino</span>
+            <span>Robotics</span>
+            <span>Bluetooth</span>
+          </div>
+          <div class="project-hover-bar"></div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card">
+          <div class="project-number">03</div>
+          <div class="project-icon">📲</div>
+          <h3>NFC Tag Business</h3>
+          <p>
+            A business concept using NFC tags to create smart digital business cards — tap to
+            share contacts, portfolios, and social links instantly. No app needed.
+          </p>
+          <div class="project-tags">
+            <span>NFC</span>
+            <span>Business Idea</span>
+            <span>Tech Product</span>
+          </div>
+          <div class="project-hover-bar"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-label">04 / Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="contact-subtitle">
+        Have an idea, a project, or just want to say hi? I'm always open to a good conversation.
+      </p>
+      <div class="contact-cards">
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/yourphonenumber" target="_blank" class="contact-card" id="whatsapp-link">
+          <div class="contact-card-icon">
+            <!-- WhatsApp SVG icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">WhatsApp</span>
+            <span class="contact-card-value">Message Me</span>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/yourusername" target="_blank" class="contact-card" id="instagram-link">
+          <div class="contact-card-icon">
+            <!-- Instagram SVG icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">Instagram</span>
+            <span class="contact-card-value">Follow Me</span>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:youremail@gmail.com" class="contact-card" id="email-link">
+          <div class="contact-card-icon">
+            <!-- Email SVG icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="contact-card-info">
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">youremail@gmail.com</span>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">JEG<span class="accent">.</span></span>
+      <p>Designed & Built by Jegatheesh · 2025</p>
+      <p class="footer-quote">"The best way to predict the future is to create it."</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
